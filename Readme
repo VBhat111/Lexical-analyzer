@@ -1,0 +1,4 @@
+How to run makefile:
+1.Enter 'make' on terminal
+2.The terminal will ask you to enter input files (input.mc) for both iterative and non-iterative codes.
+3.After you have entered the input file it will generate two output files for both the analyzers.
